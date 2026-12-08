@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
@@ -14,7 +15,15 @@ export default function SiteHeader() {
       <nav className="w-full md:w-4/5 lg:w-3/5 xl:w-1/2 mx-auto bg-[#335f92] text-white rounded-b-3xl shadow-lg">
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center justify-between px-8 py-4">
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex items-center gap-3">
+            <Image
+              src="/images/logo.png"
+              alt="SkillKwiz Logo"
+              width={45}
+              height={45}
+              className="h-11 w-auto object-contain"
+              priority
+            />
             <div className="flex flex-col">
               <span className="text-2xl font-bold text-white tracking-wide">SkillKwiz</span>
               <span className="text-xs text-gray-200 -mt-1">How much do you know?</span>
@@ -60,7 +69,15 @@ export default function SiteHeader() {
         {/* Mobile Navigation */}
         <div className="md:hidden">
           <div className="flex items-center justify-between px-6 py-4">
-            <Link href="/" className="flex items-center">
+            <Link href="/" className="flex items-center gap-2">
+              <Image
+                src="/images/logo.png"
+                alt="SkillKwiz Logo"
+                width={35}
+                height={35}
+                className="h-9 w-auto object-contain"
+                priority
+              />
               <span className="text-xl font-bold text-white tracking-wide">SkillKwiz</span>
             </Link>
 
